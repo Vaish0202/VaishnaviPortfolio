@@ -171,7 +171,7 @@ window.PORTFOLIO = {
       points: ["Spring Cloud Gateway, JWT and RBAC across services; XGBoost / Random Forest fraud scoring on transaction data; React admin dashboard."],
       stack: ["Java", "Spring Boot", "Spring Cloud Gateway", "XGBoost", "React"],
       tags: ["ML", "Full-stack"],
-      links: [{ label: "Code", href: "https://github.com/Vaish0202/bee-banking" }],
+      links: [{ label: "Code", href: "https://github.com/Vaish0202/beesite.git" }],
     },
   ],
 
