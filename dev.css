@@ -92,3 +92,4 @@ body{background-image:radial-gradient(rgba(0,0,0,.09) 1px,transparent 1px);backg
 .cert-verify{display:inline-block;margin-top:.5rem;font-weight:600;border-bottom:1px solid currentColor}
 .cert-verify[href=""]{display:none}
 @media(max-width:700px){.cap{grid-template-columns:1fr;gap:.4rem}.cert-row{flex-direction:column;align-items:flex-start}}
+

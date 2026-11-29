@@ -1,304 +1,215 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title class="magnet">Vaishnavi Likhe | AI Engineer</title>
-    <meta name="description" content="AI Engineer building agentic and LLM-powered systems. LangGraph, RAG, XGBoost, Spring Boot, React.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
-    <link rel="stylesheet" href="dev.css">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1420'/%3E%3Ctext x='32' y='42' font-size='28' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%232f6bff'%3EVL%3C/text%3E%3C/svg%3E">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Vaishnavi Likhe | AI Engineer">
-    <meta property="og:description" content="Agentic AI, RAG and hybrid ML+LLM systems. Two published preprints.">
-    <meta property="og:url" content="https://vaishportfolio.netlify.app/">
-    <meta property="og:image" content="https://vaishportfolio.netlify.app/assets/vaishnavi1.png">
-    <meta name="twitter:card" content="summary">
-    <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
-    
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sheryjs/dist/Shery.css" />
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaishnavi Likhe | Agentic AI & GenAI Engineer</title>
+  <meta name="description" content="Vaishnavi Likhe builds production RAG pipelines and multi-agent LLM systems (LangGraph, MCP) with evaluation built in. Pune, open to relocation." />
+  <meta property="og:title" content="Vaishnavi Likhe | Agentic AI & GenAI Engineer" />
+  <meta property="og:description" content="RAG pipelines, multi-agent systems and LLM evaluation. 2 research preprints, 2.5+ years at Endava." />
+  <meta property="og:image" content="https://vaishportfolio.netlify.app/assets/img/hero.webp" />
+  <meta property="og:url" content="https://vaishportfolio.netlify.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sheryjs/dist/Shery.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Vaishnavi Likhe","jobTitle":"Agentic AI & GenAI Engineer","url":"https://vaishportfolio.netlify.app/","sameAs":["https://github.com/Vaish0202","https://www.linkedin.com/in/vaishnavi-likhe-9b52a022a/"],"address":{"@type":"PostalAddress","addressLocality":"Pune","addressCountry":"IN"}}
+  </script>
 </head>
 <body>
-    <nav id="desktop-nav">
-        <div class="logo magnet">Vaishnavi Likhe</div>
-        <div >
-            <ul class="nav-links">
-                 <li class="magnet"> <a href="#about">About</a></li>
-                 <li class="magnet"> <a href="#education">Academics</a></li>
-                 <li class="magnet"> <a href="#experience">Skills</a></li>
-                 <li class="magnet"> <a href="#projects">Projects</a></li>
-<li class="magnet"> <a href="#research">Research</a></li>
-                 <li class="magnet"> <a href="#contact">Contact</a></li>
-            </ul>
-        </div>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="nav__brand magnet" href="#top">Vaishnavi<span>.</span></a>
+    <button class="nav__menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav__links">
+      <a href="#about">About</a>
+      <a href="#agents">Agents</a>
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#ask">Ask my CV</a>
+      <a href="#contact">Contact</a>
+      <button class="theme magnet" aria-label="Switch colour theme"><span aria-hidden="true">◐</span></button>
     </nav>
-    <nav id="hamburger-nav">
-        <div class="logo">Vaishnavi Likhe</div>
-        <div class="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
+  </header>
 
-            </div>
-
-            <div class="menu-links">
-                <li class="magnet"> <a href="#about" onclick="toggleMenu()">About</a></li>
-                <li class="magnet"> <a href="#education" onclick="toggleMenu()">Academics</a></li>
-                <li class="magnet"> <a href="#experience" onclick="toggleMenu()">Skills</a></li>
-                <li class="magnet"> <a href="#projects" onclick="toggleMenu()">Project</a></li>
-<li class="magnet"> <a href="#research">Research</a></li>
-                <li class="magnet"> <a href="#contact" onclick="toggleMenu()">Contact</a></li>
-            </div>
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <canvas class="hero__net" aria-hidden="true"></canvas>
+      <div class="hero__inner">
+        <div class="hero__text">
+          <p class="status"><span class="dot"></span><span data-bind="status"></span></p>
+          <h1 class="hero__name magnet" data-bind="name"></h1>
+          <p class="hero__role"><span id="role"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__intro" data-bind="intro"></p>
+          <div class="hero__cta">
+            <a class="btn btn--solid magnet" data-href="cv" target="_blank" rel="noopener">Download CV</a>
+            <a class="btn magnet" href="#agents">Watch an agent run</a>
+          </div>
+          <ul class="socials">
+            <li><a data-href="links.github" target="_blank" rel="noopener"><img src="assets/github.png" alt="" />GitHub</a></li>
+            <li><a data-href="links.linkedin" target="_blank" rel="noopener"><img src="assets/linkedin.png" alt="" />LinkedIn</a></li>
+            <li><a data-href="links.leetcode" target="_blank" rel="noopener"><img src="assets/leetcode.png" alt="" />LeetCode</a></li>
+          </ul>
         </div>
-    </nav>
-
-    <section id="profile">
-        <div class="section_pic-container">
-            <img src="./assets/vaishnavi1.png" alt="vaish photo" srcset="">
+        <div class="hero__visual">
+          <div class="orbit" id="orbit" aria-hidden="true"></div>
+          <img class="hero__photo" data-src="photo" alt="Vaishnavi Likhe" width="640" height="640" />
         </div>
-        <div class="section_text">
-            <p class="section_text_p1">
-                Hello, I'm
-            </p>
-            <h1 class="title magnet">Vaishnavi Likhe</h1>
-            <p class="section_text_p2"><span id="role">AI Engineer</span><span class="caret">|</span></p>
-            <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('assets/Vaishnavi_CV (1).pdf')">Download CV</button>
-                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact</button>
-            </div>
-            <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="my Linkedin Profile" class="icon"
-                onclick="location.href='https://www.linkedin.com/in/vaishnavi-likhe-9b52a022a/'">
-                <img src="./assets/github.png" alt="my Github Profile" class="icon"
-                onclick="location.href='https://github.com/Vaish0202'">
-                <img src="./assets/leetcode.png" alt="my leetcode Profile" class="icon"
-                onclick="location.href='https://leetcode.com/Vaish_99/'">
-            </div>
-            <div class="term" aria-label="Profile as code">
-                <div class="term-bar"><i></i><i></i><i></i><span>vaishnavi.py</span></div>
-<pre><span class="k">class</span> <span class="f">Engineer</span>:
-    name = <span class="s">"Vaishnavi Likhe"</span>
-    focus = [<span class="s">"agentic AI"</span>, <span class="s">"RAG"</span>, <span class="s">"ML"</span>]
-    stack = [<span class="s">"LangGraph"</span>, <span class="s">"XGBoost"</span>, <span class="s">"FastAPI"</span>, <span class="s">"React"</span>]
-    published = <span class="n">2</span>  <span class="c"># Zenodo preprints</span>
-    open_to = <span class="s">"AI / ML / Full-Stack roles"</span></pre>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <section id="about">
-        <p class="section_text_p1">// get to know more</p>
-        <h1 class="title">About Me</h1>
-        <div class="section-container">
-            <div class="section_pic_container">
-                <img src="./assets/vaishnavi photo.jpg" alt="Profile picture" class="about-pic about-img" />
-            </div>
-            <div class="about-details-container">
-                <div class="about-containers">
-                    <div class="details-container">
-                        <img src="./assets/experience.png" alt="experience icon" class="icon"/>
-                        <h1>Experience</h1>
-                        <p>AI Engineer at <br /> Endava Solutions</p>
-                    </div>
-                    <div class="details-container ">
-                        <img src="./assets/education.png" alt="experience icon" class="icon"/>
-                        <h1>Education</h1>
-                        <p>BTech. Bachelors Degree <br /> at MIT Academy of Engineering</p>
-                    </div>
-                </div>
-                <div class="text-container a"><p><b>Languages:</b> English, Hindi, Marathi <br><b>Email:</b> vaishnavilikhe0000@gmail.com <br><b>Based in:</b> Pune, open to Bangalore / Remote</p></div>
-                <div class="text-container a text-animate"><p class="tag">AI Engineer building agentic and LLM-powered systems that automate software testing. I grew from developer to tester to AI engineer, publish my research on Zenodo, and like turning manual workflows into reliable automation.</p></div>
-            </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
 
-            
+    <section class="stats" aria-label="Highlights"><dl id="stats"></dl></section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="reveal">About</h2>
+      <div class="about">
+        <figure class="about__photo reveal"><img data-src="aboutPhoto" alt="Vaishnavi outdoors" loading="lazy" /></figure>
+        <div class="about__text">
+          <div id="about-paras" class="reveal"></div>
+          <dl class="facts reveal" id="facts"></dl>
         </div>
-        
-        <img src="./assets/arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#education'" />
-        
+      </div>
+      <h3 class="subhead reveal">How I work</h3>
+      <div class="caps" id="caps"></div>
     </section>
 
-    
-
-    <section id="education">
-        <h1 class="title">Education</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-            <div class="details-container color-container ">
-                <div class="article-container">
-                    <img src="./assets/mitaoe.jpg" alt="MIT Academy of Engineering, Pune" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title" >Btach: 8.14 CGPA</h2>
-                <h3 class="tag">MIT Academy of Engineering, Alandi, Pune</h3>
-                <div class="tag">Graduate of MIT Academy of Engineering, an esteemed institution established in 1999 by Prof. Dr. Vishwanath Karad, the Founder and Executive President of the renowned MIT Group. With specialization is in Computer Engineering, with a minor in Cloud Computing.</div>
-            </div>
-            <div class="details-container  color-container ">
-                <div class="article-container ">
-                    <img src="./assets/bharatEnglish.jpg" alt="Bharat New English School, Pune" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title" >HSC: 84% </h2>
-                <h3 class="tag">Bharat New English School & Jr College, Pune</h3>
-                <div class="tag">Bharat English school and Junior College, Vidya Prasarini Sabha known as VPS by the people, was established on 3rd December, 1923. completed my Higher Secondary education from Bharat New English school with subjects - Physics, Chemistry, Mathematics, Biology.</div>
-            </div>
-            <div class="details-container color-container ">
-                <div class="article-container">
-                    <img src="./assets/nmvv.jpg" alt="Navin Madhyamik Vidyalaya, Markal" class="project-img" />
-                </div>
-                <h2 class="margintop experience-sub-title project-title" >SSC: 92%</h2>
-                <!-- <div class="tag">92%</div> -->
-                <h3 class="tag">Navin Madyamik Vidyalaya, Markal, Pune</h3>
-                <div class="tag">Navin Makdyamik Vidyalaya was established in 2000. I studied at this school until the tenth grade and received a 92% on my Secondary School Certificate.</div>
-            </div></div>
-            
-
+    <!-- LIVE AGENT TRACE -->
+    <section id="agents" class="section agents">
+      <div class="section__head">
+        <div>
+          <h2 class="reveal">Watch an agent run</h2>
+          <p class="lede reveal">Pick a system I built and see how one run moves through it, including the failure it recovers from and the point where a person signs off.</p>
         </div>
-        <img src="./assets/arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#certifications'" />
+      </div>
+      <div class="agents__tabs" role="tablist" id="agent-tabs"></div>
+      <div class="agents__stage reveal">
+        <ol class="graph" id="graph" aria-hidden="true"></ol>
+        <figure class="trace" aria-label="Agent run log">
+          <figcaption class="trace__head">
+            <span class="trace__lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span id="trace-title">agent run</span>
+            <button class="trace__replay magnet" type="button">Replay</button>
+          </figcaption>
+          <ol class="trace__steps" id="trace-steps"></ol>
+          <p class="trace__foot" id="trace-foot"></p>
+        </figure>
+      </div>
+      <p class="note">Illustrative runs based on how each system works; inputs are made up.</p>
     </section>
 
-    <section id="certifications">
-        <h1 class="title">Certifications</h1>
-<div class="certs"><div class="cert-row"><img class="cert-img" src="assets/cert-databricks.png" alt="Generative AI Engineer Associate badge" onerror="this.style.display='none'"><div><span class="pub-y">Databricks &middot; 2026</span><h3>Generative AI Engineer Associate</h3><p>Building LLM applications: prompting, RAG with vector search, evaluation and governance.</p><a class="cert-verify" href="" target="_blank" rel="noopener">Verify credential &#8599;</a></div></div><div class="cert-row"><img class="cert-img" src="assets/cert-aws-ai.png" alt="Certified AI Practitioner badge" onerror="this.style.display='none'"><div><span class="pub-y">AWS &middot; 2026</span><h3>Certified AI Practitioner</h3><p>AI, machine learning and generative AI fundamentals, and responsible AI on AWS.</p><a class="cert-verify" href="" target="_blank" rel="noopener">Verify credential &#8599;</a></div></div><div class="cert-row"><img class="cert-img" src="assets/cert-aws-cloud.png" alt="Certified Cloud Practitioner badge" onerror="this.style.display='none'"><div><span class="pub-y">AWS &middot; 2024</span><h3>Certified Cloud Practitioner</h3><p>Core cloud concepts, key AWS services, security and pricing.</p><a class="cert-verify" href="" target="_blank" rel="noopener">Verify credential &#8599;</a></div></div></div><h2 class="sub-head">// academy and course badges</h2>
-        <div class="experience-details-container">
-            <div class="about-containers">
-            <div class="details-container color-container ">
-                <div class="article-container">
-                    <img src="./assets/awscloud (1).jpg" alt="AWS Cloud Practitioner badge" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title" >AWS Academy Graduate</h2>
-                <div class="tag"><a href="https://www.credly.com/badges/f929ead2-bbfe-4771-b5d3-a9b1ba2855b2/linked_in_profile">AWS Cloud Practitioner</a></div>
-            </div>
-            <div class="details-container  color-container ">
-                <div class="article-container ">
-                    <img src="./assets/cloud architecting.jpg" alt="AWS Cloud Architecting badge" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title" >AWS Academy Graduate </h2>
-                <div class="tag"><a href="https://www.credly.com/badges/20f2ca09-4166-4fce-a3d2-ce44b107a4e2/public_url">AWS Cloud Architecting</a></div>
-            </div>
-            <div class="details-container  color-container ">
-                <div class="article-container ">
-                    <img src="./assets/networking.jpg" alt="Cisco Networking Essentials badge" class="project-img" />
-                </div>
-                <h2 class="experience-sub-title project-title" >Cisco</h2>
-                <div class="tag"><a href="https://www.credly.com/badges/b57aee02-3e4f-4432-ab2b-decc15e9e0f9/linked_in_profile">Networking Essentials</a></div>
-            </div>
-            <div class="details-container color-container ">
-                <div class="article-container">
-                    <img src="./assets/google readliness.jpg" alt="Google Cloud Career Readiness badge" class="project-img" />
-                </div>
-                <h2 class="margintop experience-sub-title project-title" >Google Cloud</h2>
-                <!-- <div class="tag">92%</div> -->
-                <div class="tag"><a href="https://www.cloudskillsboost.google/public_profiles/2417acb5-5c84-4d19-a963-b77b5262a05c">Google Cloud Career Readiness Program Certification</a></div>
-            </div>
+    <!-- EXPERIENCE -->
+    <section id="work" class="section">
+      <h2 class="reveal">Work</h2>
+      <div class="timeline-wrap">
+        <span class="timeline-line" aria-hidden="true"></span>
+        <ol class="timeline" id="experience"></ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section__head">
+        <h2 class="reveal">Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+      </div>
+      <div class="projects" id="project-list"></div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" class="section">
+      <h2 class="reveal">Research</h2>
+      <div class="research" id="research-list"></div>
+    </section>
+
+    <!-- ASK MY CV -->
+    <section id="ask" class="section ask">
+      <div class="ask__grid">
+        <div class="ask__intro">
+          <h2 class="reveal">Ask my CV</h2>
+          <p class="reveal">A small retrieval demo: your question is scored against chunks of my CV with BM25, right in your browser, and the best-matching passages come back with their source. No LLM, so nothing is made up.</p>
         </div>
-            
-
+        <div>
+          <form class="ask__form" id="ask-form">
+            <label for="ask-input" class="sr">Question</label>
+            <input id="ask-input" type="text" placeholder="e.g. Has she built self-healing agents?" autocomplete="off" />
+            <button class="btn btn--solid magnet" type="submit">Search</button>
+          </form>
+          <div class="ask__chips" id="ask-chips"></div>
+          <ol class="ask__results" id="ask-results" aria-live="polite"></ol>
         </div>
-        <img src="./assets/arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#experience'" />
-    </section>
-    
-
-    
-
-    <section id="experience">
-        <p class="section_text_p1">
-            // explore my
-        </p>
-        <h1 class="title">Experience &amp; Skills</h1>
-<div class="xp-wrap"><p class="xp-co">Endava Solutions, Bangalore (formerly GalaxE Solutions) &middot; Jan 2024 &ndash; Sep 2026</p>
-<div class="xp"><div class="xp-when">Latest</div><div><h3>AI Engineer</h3><ul class="case-pts"><li>Built two agentic platforms for QA teams: one turns Jira stories into reviewed Playwright automation, the other migrates Selenium and Cypress suites to Playwright.</li><li>Built an LLM system that converts user stories into structured test cases, with automated evaluation metrics and human review.</li><li>Built an n8n workflow that uses RAG over existing specs and Page Objects to generate Cypress tests without duplicating code.</li></ul></div></div>
-<div class="xp"><div class="xp-when">Before</div><div><h3>Software Tester</h3><p>Full-lifecycle QA across functional, API, database and automation testing with Selenium, Playwright, REST Assured and Cypress, plus defect investigation across teams.</p></div></div>
-<div class="xp"><div class="xp-when">Start</div><div><h3>Associate Developer (Intern)</h3><p>Joined in development during GalaxE Solutions' acquisition by Endava, then converted to a full-time role.</p></div></div>
-<h2 class="sub-head left">// how I work</h2><div class="caps"><div class="cap"><div><h3>Agentic workflows</h3><p>State machines with approval gates, retries and resumable runs, not one-shot prompts.</p></div><p class="cap-tools">LangGraph &middot; LangChain &middot; n8n &middot; MCP</p></div><div class="cap"><div><h3>Retrieval and LLM engineering</h3><p>Grounding models in a team's own standards, with structured outputs and safe fallbacks.</p></div><p class="cap-tools">RAG &middot; pgvector &middot; ChromaDB &middot; OpenAI API &middot; Llama 3.2 (Ollama) &middot; prompt engineering</p></div><div class="cap"><div><h3>Applied ML</h3><p>Picking the right model for the job and measuring it honestly.</p></div><p class="cap-tools">XGBoost &middot; scikit-learn &middot; feature engineering &middot; PSI &middot; Cohen's Kappa</p></div><div class="cap"><div><h3>Backend and product engineering</h3><p>APIs, persistence and interfaces that make AI usable by real teams.</p></div><p class="cap-tools">Python &middot; FastAPI &middot; Java &middot; Spring Boot &middot; PostgreSQL &middot; React &middot; TypeScript &middot; Docker &middot; AWS</p></div><div class="cap"><div><h3>Quality engineering</h3><p>Years in testing mean validation and evaluation are built in from the start.</p></div><p class="cap-tools">Playwright &middot; Selenium &middot; Cypress &middot; REST Assured &middot; pytest</p></div></div></div>
-<img src="./assets/arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#projects'" />
+      </div>
     </section>
 
-    <section id="projects">
-        <p class="section_text_p1">// explore my recent</p>
-        <h1 class="title">Projects</h1>
-<div class="work"><article class="case"><div class="case-n">01</div><div class="case-body"><div class="case-meta">Personal project &middot; Research</div><h3>QA Assistant</h3><p class="case-sum">An agentic system that decides whether a failing test is an application bug or a problem in the test code, then drafts the Jira ticket or the fix.</p><ul class="case-pts"><li>XGBoost on 52 engineered features makes the call in under a millisecond; Llama 3.2 writes the explanation and fix suggestions.</li><li>Five LangGraph agents, with a human approval step before any Jira ticket is created.</li><li>76.7% accuracy on a 30-case evaluation, up from a 60% LLM-only baseline. Published as a preprint.</li></ul><p class="case-stack">LangGraph &middot; XGBoost &middot; Llama 3.2 &middot; Ollama &middot; FastAPI &middot; React &middot; Jira API</p><div class="case-links"><a href="https://github.com/Vaish0202/qa-assistant" target="_blank" rel="noopener">GitHub &#8599;</a><a href="https://doi.org/10.5281/zenodo.22793445" target="_blank" rel="noopener">Paper &#8599;</a></div></div></article><article class="case"><div class="case-n">02</div><div class="case-body"><div class="case-meta">Endava &middot; Proof of concept</div><h3>AI-Powered Test Automation Platform</h3><p class="case-sum">Takes a Jira story to reviewed Playwright BDD automation, with a person approving at the key steps.</p><ul class="case-pts"><li>LangGraph workflow: requirement check, browser discovery, test design, generation, validation, healing and execution.</li><li>RAG over pgvector supplies the team's testing standards, and the LLM returns structured, schema-checked output.</li><li>PostgreSQL stores every run, so a workflow can pause for approval and resume where it stopped.</li></ul><p class="case-stack">LangGraph &middot; OpenAI &middot; FastAPI &middot; React &middot; PostgreSQL &middot; pgvector &middot; MCP &middot; Playwright</p></div></article><article class="case"><div class="case-n">03</div><div class="case-body"><div class="case-meta">Endava &middot; Proof of concept</div><h3>Test Framework Migration Platform</h3><p class="case-sum">Converts Selenium/Cucumber and Cypress suites into Playwright frameworks that actually run.</p><ul class="case-pts"><li>Parses a repository into an intermediate representation and dependency graph; a deterministic planner orders the work.</li><li>Generation mixes deterministic transforms with LLM calls, checked by static validation and sandboxed test runs.</li><li>Failures are classified and repaired, and any repair that causes regressions is rolled back.</li></ul><p class="case-stack">LangGraph &middot; OpenAI &middot; FastAPI &middot; Tree-sitter &middot; ChromaDB &middot; Redis &middot; Docker</p></div></article></div>
-<img src="./assets/arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#research'" />
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills" id="skills-list"></div>
     </section>
 
-    <section id="research">
-        <p class="section_text_p1">// published</p>
-        <h1 class="title">Research</h1>
-<ol class="pubs"><li><span class="pub-y">2026 &middot; Preprint</span><a href="https://doi.org/10.5281/zenodo.22793445" target="_blank" rel="noopener">QA Assistant: An Agentic AI System for Intelligent Test Failure Classification and Automated Bug Diagnosis</a><p>A hybrid XGBoost and Llama 3.2 system; 76.7% accuracy on 30 labeled test cases.</p></li>
-<li><span class="pub-y">2026 &middot; Preprint</span><a href="https://doi.org/10.5281/zenodo.22902516" target="_blank" rel="noopener">When to Use ML, LLM, or Hybrid Approaches for Software Test Failure Classification: A Framework-Aware Comparative Study</a><p>Pure ML, pure LLM and hybrid pipelines compared across four testing frameworks; no single method wins.</p></li></ol>
-</section>
-    
-    <section id="academics">
-        <div class="hobbies-container article-container">
-            <h1 class="title">Hobbies</h1>
-            <div class="hobby-main color-container ">
-                <div class="hobby-element color-container ">
-                    <img src="./assets/reading.jpg" alt="hobby" class="hobby-img">
-                    <button class="btn btn-color-2 project-btn def" >
-                        Reading
-                    </button>
-                </div>
-                <div class="hobby-element color-container ">
-                    <img src="./assets/cooking.jpeg" alt="hobby" class="hobby-img">
-                    <button class="btn btn-color-2 project-btn def" >
-                        Cooking
-                    </button>
-                </div>
-                <div class="hobby-element color-container ">
-                    <img src="./assets/skeching.jpg" alt="hobby" class="hobby-img">
-                    <button class="btn btn-color-2 project-btn def" >
-                        Sketching
-                    </button>
-                </div>
-                <div class="hobby-element color-container ">
-                    <img src="./assets/music.jpg" alt="hobby" class="hobby-img">
-                    <button class="btn btn-color-2 project-btn">
-                        Music
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <img src="./assets/arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#contact'" />
-    </section>
-    <section id="contact">
-        <p class="section_text_p1">// get in touch</p>
-        <h1 class="title">Contact Me</h1>
-        <div class="contact-info-upper-container">
-            <div class="contact-info-container">
-                <img src="./assets/email.png" alt="email" class="icon contact-icon email-icon" />
-                <p><a href="mailto:vaishnavilikhe0000@gmail.com">vaishnavilikhe0000@gmail.com</a></p>
-            </div>
-            <div class="contact-info-container">
-                <img src="./assets/linkedin.png" alt="linkedin icon" class="icon contact-icon" />
-                <p><a href="https://www.linkedin.com/in/vaishnavi-likhe-9b52a022a/">LinkedIn</a></p>
-            </div>
-        </div>
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+      <h2 class="reveal">Certifications</h2>
+      <ul class="certs" id="cert-list"></ul>
+      <h3 class="subhead reveal">Academy and course badges</h3>
+      <ul class="badges" id="badge-list"></ul>
     </section>
 
-    <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">&#9680;</button>
-    <footer>
-        <nav>
-            <div class="nav-links-container">
-                <ul class="nav-links">
-                    <li class="magnet"> <a href="#about">About</a></li>
-                    <li class="magnet"> <a href="#education">Academics</a></li>
-                    <li class="magnet"> <a href="#experience">Skills</a></li>
-                    <li class="magnet"> <a href="#projects">Projects</a></li>
-<li class="magnet"> <a href="#research">Research</a></li>
-                    <li class="magnet"> <a href="#contact">Contact</a></li>
-               </ul>
-            </div>
-        </nav>
-        <p>Copyright&#169; 2026 Vaishnavi Likhe. All Rights Reserved.</p>
-    </footer>
+    <!-- EDUCATION + HOBBIES -->
+    <section id="education" class="section edu-sec">
+      <div>
+        <h2 class="reveal">Education</h2>
+        <div class="edu reveal" id="edu"></div>
+      </div>
+      <div>
+        <h2 class="reveal">Away from the keyboard</h2>
+        <ul class="hobbies" id="hobbies"></ul>
+      </div>
+    </section>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- GITHUB -->
+    <section id="github" class="section">
+      <div class="section__head">
+        <h2 class="reveal">Latest on GitHub</h2>
+        <a class="link" data-href="links.github" target="_blank" rel="noopener">All repositories ↗</a>
+      </div>
+      <ul class="repos" id="repo-list"><li class="repos__empty">Loading repositories…</li></ul>
+    </section>
 
-    <!-- Scroll Trigger is needed for Scroll Effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.163.0/three.module.min.js" integrity="sha512-g1j6pTQxNd1pZRKqxCPDEDg/QbDBNIvOgwo80Uew+V9xZweFEW4Hj4BlyvHKKAjze45oLDh5Ehe51UyZnwM2Jw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script  type="text/javascript"  src="https://unpkg.com/sheryjs/dist/Shery.js"></script> <!-- Recommended -->
-   <script src="script.js"></script> 
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2 class="contact__title">Let's build something reliable</h2>
+      <p>I'm looking for AI engineer roles working on agents, RAG or LLM evaluation. Based in Pune and open to relocation.</p>
+      <div class="contact__row">
+        <a class="btn btn--solid magnet" id="mail-link"><img src="assets/email.png" alt="" />Email me</a>
+        <button class="btn magnet" id="copy-email" type="button">Copy email</button>
+        <a class="btn magnet" data-href="links.linkedin" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact__email" data-bind="email"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Vaishnavi Likhe</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
